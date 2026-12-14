@@ -9,7 +9,7 @@ classical ML and deep learning.
   as project lead, Scrum Master and data engineer (multi-task 1D-CNN for control loop diagnosis)
 - Building an edge-AI system for movement analysis in rehabilitation
 - Looking for a working student position in AI, data science or software development
-  from February 2027
+  from April 2027
 
 ## Projects
 - **[Glove detection](https://github.com/enes-sami-oege/glove-detection-ml):** image classifier
